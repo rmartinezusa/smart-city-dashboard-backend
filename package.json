@@ -1,0 +1,12 @@
+{
+  "name": "smart-city-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Build a Smart City Sustainability / Digital Twin Dashboard that visualizes and simulates urban metrics such as air quality, energy usage, traffic density, noise and water usage. The app provides real-time updates, historical charts, map-based heatmaps, and an optional 3D simulation layer. 🤞🤞🤞",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
