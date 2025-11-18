@@ -1,0 +1,52 @@
+# Node
+node_modules/
+npm-debug.log
+pnpm-lock.yaml
+yarn.lock
+dist/
+build/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp   
+*.swo
+Thumbs.db
+*.bak
+*.tmp
+*.old
+*.orig
+*.rej
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.logs
+*.history
+*.sass-cache
+*.cache
+*.project
+*.classpath
+*.settings/
+*.factorypath  
+*.launch
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.ipr
+*.iws

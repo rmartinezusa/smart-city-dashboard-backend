@@ -4,9 +4,16 @@
   "description": "Build a Smart City Sustainability / Digital Twin Dashboard that visualizes and simulates urban metrics such as air quality, energy usage, traffic density, noise and water usage. The app provides real-time updates, historical charts, map-based heatmaps, and an optional 3D simulation layer. 🤞🤞🤞",
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
+  "type": "module",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.8.1"
   }
 }
